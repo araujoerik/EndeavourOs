@@ -4,16 +4,16 @@ if status is-interactive
     starship init fish | source
 end
 
-#aliases
+# aliases
 alias gs "git status"
 alias ga "git add"
 alias gc "git commit -m"
 alias gpush "git push -u origin main"
-alias update "sudo dnf update"
-alias install "sudo dnf install"
-alias upgrade "sudo dnf upgrade"
-alias search "sudo dnf search"
-alias remove "sudo dnf remove"
+alias update "sudo pacman -Syu"
+alias install "sudo pacman -Sy"
+alias remove "sudo pacman -Rs"
+alias search "sudo pacman -Ss"
+alias info "sudo pacman -Si"
 
 # Theme
 fish_config theme choose catppuccin-mocha --color-theme=dark
